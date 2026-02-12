@@ -1,6 +1,6 @@
 ---
 title: "Applying Reinforcement Learning to Prisoner's Dilemma with Python"
-date: 2025-09-02 09:10:32
+date: 2025-10-02 09:10:32
 tags: [Machine Learning, Game Theory]
 description: Learn how a Q-Learning agent tackles the Iterated Prisoner’s Dilemma. Explore strategies, training process, and key insights from reinforcement learning.
 ---
